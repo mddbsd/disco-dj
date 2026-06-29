@@ -186,7 +186,7 @@ disco-dj/
 | Componente | Propósito |
 |------------|-----------|
 | `Navbar` | Navegación responsiva con menú según rol |
-| `ProtectedRoute` | Guard de rutas por autenticación y rol |
+| `ProtectedRoute` | Guard de rutas por autenticación y rol |asd@asd.com
 | `Layout` | Layout común (Navbar + main + footer) |
 | `LoginPage` | Formulario de inicio de sesión |
 | `RegisterPage` | Formulario de registro |

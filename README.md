@@ -194,23 +194,23 @@ Las credenciales se configuran en tu archivo `.env`.
 
 ```
                     ┌─────────────────────┐
-                    │     Frontend         │
-                    │  React 19 + Vite     │
-                    │  TailwindCSS 4       │
+                    │     Frontend        │
+                    │  React 19 + Vite    │
+                    │  TailwindCSS 4      │
                     └────────┬────────────┘
                              │  HTTP (JSON)
                              ▼
 ┌─────────────────────────────────────────────────┐
-│               Backend (REST API)                 │
-│        Spring Boot 3 + Java 21 + Maven           │
+│               Backend (REST API)                │
+│        Spring Boot 3 + Java 21 + Maven          │
 │   ┌─────────┬──────────┬──────────┬──────────┐  │
 │   │  Auth   │  Public  │ Private  │  Global  │  │
 │   │ /auth/* │/public/* │ /api/*   │Exception │  │
 │   └─────────┴──────────┴──────────┴──────────┘  │
-│   ┌─────────────────────────────────────────┐    │
-│   │   JWT Security + Spring Security        │    │
-│   │   JPA/Hibernate + Flyway Migrations     │    │
-│   └─────────────────────────────────────────┘    │
+│   ┌─────────────────────────────────────────┐   │
+│   │   JWT Security + Spring Security        │   │
+│   │   JPA/Hibernate + Flyway Migrations     │   │
+│   └─────────────────────────────────────────┘   │
 └───────────────────────┬─────────────────────────┘
                         │  JDBC
                         ▼
