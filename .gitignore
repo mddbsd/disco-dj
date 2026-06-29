@@ -1,0 +1,47 @@
+# ============================================================
+# DiscoDJ — .gitignore raíz (monorepo)
+# Cubre: Java, Node, IDE, OS, Docker, .env
+# ============================================================
+
+# --- Java / Maven ---
+backend/target/
+*.class
+*.jar
+*.war
+*.log
+hs_err_pid*
+replay_pid*
+
+# --- Node.js / pnpm ---
+frontend/node_modules/
+frontend/dist/
+frontend/.pnpm-store/
+frontend/tsconfig.tsbuildinfo
+frontend/.vite/
+
+# --- IDE ---
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Environment (contiene secrets) ---
+.env
+backend/.env
+frontend/.env
+
+# --- Misc ---
+*.tmp
+*.bak
+*.orig
